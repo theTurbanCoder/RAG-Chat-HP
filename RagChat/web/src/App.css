@@ -1,38 +1,82 @@
-.App {
-  text-align: center;
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    background-color: #f5f5f5;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+    margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.message-list {
+    width: 80%;
+    max-width: 400px;
+    height: 70%;
+    overflow-y: auto;
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.message {
+    margin: 10px 0;
+    display: flex;
+    justify-content: flex-start; /* Align user messages to the left */
 }
 
-.App-link {
-  color: #61dafb;
+.message.user {
+    justify-content: flex-end; /* Align server messages to the right */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.message span {
+    padding: 10px 15px;
+    border-radius: 20px;
+    background-color: #e6f7ff;
+    color: #333;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+.message.server span {
+    background-color: #fff1b8;
+    color: #333;
+}
+
+.timestamp {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 5px;
+}
+
+.input-form {
+    display: flex;
+    width: 80%;
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+.input-form input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    outline: none;
+}
+
+.input-form button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.input-form button:hover {
+    background-color: #0056b3;
 }
