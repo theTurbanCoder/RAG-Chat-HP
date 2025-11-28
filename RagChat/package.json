@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2",
+    "expo": "^54.0.25",
+    "typescript": "~5.9.2"
+  },
+  "name": "RagChat",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true
+}

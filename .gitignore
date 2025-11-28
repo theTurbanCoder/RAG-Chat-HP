@@ -2,3 +2,10 @@
 mise.toml
 **/*.Identifier
 **/*.pdf
+**/node_modules
+knowledge_base
+*.ipynb
+.venv
+.continue
+*.7z
+*.lock

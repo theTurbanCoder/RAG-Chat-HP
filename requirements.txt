@@ -1,0 +1,8 @@
+numpy
+chromadb
+scikit-learn
+sentence-transformers
+langchain-community
+langchain-text-splitters
+openai
+torch
